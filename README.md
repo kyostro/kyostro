@@ -3,12 +3,14 @@
 <div align="center">
 <img src="https://komarev.com/ghpvc/?username=kyostro&label=spellcaster&color=999999" /> 
 <div align="center">
-by the same anon <img src="https://files.catbox.moe/gi3hk0.jpg" width="40" height="40" /> 
+
+ color my tree [<img src="https://files.catbox.moe/gi3hk0.jpg" alt="Alt text" width="40" height="40">](https://colormytree.me/2026/01JE4H9NSKRZNW6C8EM4VTJPGV) 
+ 
  <p align="center">
 <p align="center"> 
 
 
- <img width="400" height="320" alt="kim" src="https://files.catbox.moe/06rmty.png" />  <img width="400" height="320" alt="kim" src="https://files.catbox.moe/wc9k8i.png" />
+ <img width="500" height="320" alt="kim" src="https://files.catbox.moe/zv19x7.jpg" />
 <p align="center"> 
 
  
@@ -47,6 +49,5 @@ my style changes often, i dont really have a signature style
 </details>
 
   [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=5x4d706065ojzvlgyjwa5n0m6&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=53b14f&bar_color_cover=false)](https://spotify-github-profile.kittinanx.com/api/view?uid=5x4d706065ojzvlgyjwa5n0m6&redirect=true)
-
 
 
