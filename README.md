@@ -4,13 +4,13 @@
 <img src="https://komarev.com/ghpvc/?username=kyostro&label=spellcaster&color=999999" /> 
 <div align="center">
 
- color my tree [<img src="https://files.catbox.moe/gi3hk0.jpg" alt="Alt text" width="40" height="40">](https://colormytree.me/2026/01JE4H9NSKRZNW6C8EM4VTJPGV) 
+<img src="https://files.catbox.moe/gi3hk0.jpg" alt="Alt text" width="40" height="40">
  
  <p align="center">
 <p align="center"> 
 
 
- <img width="500" height="320" alt="kim" src="https://files.catbox.moe/zv19x7.jpg" />
+ <img width="500" height="320" alt="kim" src="https://files.catbox.moe/ieutqw.png" />
 <p align="center"> 
 
  
